@@ -1,0 +1,20 @@
+﻿body {
+  margin: 0;
+  background: black;
+  overflow: hidden;
+}
+
+
+canvas {
+  display: block;
+  margin: auto;
+  background: #111;
+}
+
+
+/* Optional block style if you added one */
+.block {
+  width: 40px;
+  height: 20px;
+  background: white;
+}
